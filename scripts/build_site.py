@@ -542,7 +542,7 @@ def page_about():
 <h2 class="group-title">💰 예금·적금</h2><p class="lead">단리 정기예금: 원금 × 연이율 × 개월수/12. 정기적금(매월 초 납입 단리): 월 납입액 × 월이율 × n(n+1)/2. 이자소득세 15.4%(소득세 14% + 지방소득세 1.4%)를 뗀 세후 금액이며 우대금리·비과세·복리는 반영하지 않았습니다.</p>
 <h2 class="group-title">💸 이자·한도·목표 계산</h2><p class="lead">이자: 1년 이자 = 금액 × 연 금리, 한 달 이자 = 금액 × 연 금리 ÷ 12(이자만 내는 만기일시 기준). 월 상환액 → 대출 한도: 월 상환액 × (1 − (1+월이율)^−개월수) ÷ 월이율(원리금균등, 만원 단위 내림). 목표 금액 적금: 세후 만기 수령액이 목표 이상이 되는 최소 월 납입액(단리, 이자소득세 15.4%, 100원 단위 올림). 예금 금리·기간 조합은 단리 세후 이자입니다.</p>
 <h2 class="group-title">⚠️ 한계</h2><p class="lead">이 사이트의 계산은 입력 조건에 따른 참고용 추정이며 특정 금융상품의 가입·대출을 권유하지 않습니다. 계약 전 금융기관의 상품설명서와 금융감독원 금융소비자 정보포털에서 확인하세요.</p>
-<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a> 으로 보내 주세요.</p>
+<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a> 으로 보내 주세요.</p>
 """
     write("/about/", layout("/about/", "계산 기준 — 대출·DSR·예적금 계산식과 한계", "우아대출의 대출 이자, DSR, 예금·적금 계산식과 반영하지 않은 항목을 공개합니다.", body, None, [("홈", "/"), ("계산 기준", "/about/")]), "0.5")
 
@@ -552,7 +552,7 @@ def page_privacy():
 <p class="lead">우아대출(wooaloan.wooahouse.com, 이하 “서비스”)은 회원가입·로그인을 요구하지 않으며 이용자의 개인정보를 직접 수집하지 않습니다. 계산기에 입력한 값은 브라우저 안에서만 처리되고 서버로 전송되지 않습니다.</p>
 <h3>자동 수집 정보</h3><p class="lead">서비스 개선을 위해 Google Analytics로 방문자 수·페이지뷰 등 익명 통계를 수집하며, Google AdSense와 쿠팡 파트너스는 맞춤 광고를 위해 쿠키를 사용할 수 있습니다. 쿠키는 브라우저 설정에서 비활성화할 수 있습니다. (<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>)</p>
 <h3>쿠팡 파트너스</h3><p class="lead">일부 페이지에는 쿠팡 파트너스 활동의 일환으로 광고가 포함되어 있으며 이에 따른 수수료를 제공받을 수 있습니다.</p>
-<h3>문의</h3><p class="lead"><a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a></p>
+<h3>문의</h3><p class="lead"><a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a></p>
 <p class="note">최종 수정일: 2026년 10월 21일</p>
 """
     write("/privacy/", layout("/privacy/", "개인정보처리방침", "우아대출 개인정보처리방침", body, None, [("홈", "/"), ("개인정보처리방침", "/privacy/")]), sitemap=False)
